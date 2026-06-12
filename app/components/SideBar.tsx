@@ -175,8 +175,18 @@ function SidebarInner({ userRole, roleLabel, email, displayName, initials, pathn
         />
       </div>
 
+      {/* Top separator line for Super Admin dashboard */}
+      <div className="mx-4 my-2 h-px rounded-full bg-[var(--border)]/50" />
+
       {/* ── Navigation ── */}
-      <nav className="min-h-0 flex-1 overflow-y-auto px-3 pb-2" style={{ scrollbarWidth: 'none' }}>
+      <nav
+        className="min-h-0 flex-1 overflow-y-auto px-3 pb-2"
+        style={{
+          scrollbarWidth: 'thin',
+          scrollbarColor: 'rgba(147,51,234,0.35) transparent',
+          WebkitOverflowScrolling: 'touch',
+        }}
+      >
         {navSections.map((section, si) => (
           <div key={section.title} className={si > 0 ? 'mt-5' : ''}>
             {/* Section label */}
